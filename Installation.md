@@ -2,7 +2,7 @@
 
 1. First, Welcome to the Setup wizard home page will appear. Here, click on the Next Step button. 
 
-2. In the Environment Settings page, it displayed the .env file. In that file, you need to change the DB_CONNECTION, DB_HOST, DB_DATABASE, DB_USERNAME, DB_PASSWORD(if password is given) as per your connections. Don't modify or delete any other changes in that file. After completing the database connections, you must save the .env file immediately. Then, click on Next Step.
+2. In the Next step, set your application Environment Settings. In that settings you need to change the server details and your application url etc. Don't modify or delete any other changes in that file. After completing, **Don't forgot to click save .env button for before click next step button (2)**
 
 3. Third, it displayed the Php and the Apache Requirements section for the installation. No changes to be done here. Click on Next Step.
 
