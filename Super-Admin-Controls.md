@@ -9,6 +9,6 @@ Settings
 
 ![settings](https://github.com/gego-soft/php-hyip-manager-script-documentation/blob/master/images/settings1.png)
 
- In this same section, lot of banner sections are available in this application. In order to added the banner for About, Invest and Contact tabs in the header section.In many settings (like withdraw, fund transfer, home gallery, video and etc.,) available in superadmin settings.
+ In this same section, a lot of banner sections are available in this application. In order to added the banner for About, Invest and Contact tabs in the header section.In many settings (like withdraw, fund transfer, home gallery, video and etc.,) available in superadmin settings.
 
 ![settings](https://github.com/gego-soft/php-hyip-manager-script-documentation/blob/master/images/settings2.png)
