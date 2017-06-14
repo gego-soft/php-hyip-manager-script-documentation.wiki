@@ -12,4 +12,4 @@
 
 4. Fourth step is display the storage path permissions. Here also, No modifications takes place. Press install button. 
 
-5. It will takes some time and then ready to start.
+5. It will take some time and then ready to start.
