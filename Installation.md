@@ -5,9 +5,9 @@
 ![installation-1](https://github.com/gego-soft/php-hyip-manager-script-documentation/blob/master/images/installation-1.png) 
 
 2. In the Second step, set your application Environment Settings. Below mentioned images steps are given below,
-      (1). In that settings you need to change the server details and your application url etc. **Don't modify(like                                                                          env name) or delete any other changes in that file**.
-      (2). Don't forget to save, before click next step.
-      (3). Click to next step.
+     1. In that settings you need to change the server details and your application url etc. **Don't modify(like                                                                          env name) or delete any other changes in that file**.
+     2. Don't forget to save, before click next step.
+     3. Click to next step.
 
 ![installation-2](https://github.com/gego-soft/php-hyip-manager-script-documentation/blob/master/images/installation-2.png)
 
